@@ -28,6 +28,18 @@
 
 ---
 
+## 已部署上线（方式 A）
+
+**访问地址：https://k12educate.github.io/k12-learning-tool/**
+
+手机浏览器打开后 → 菜单选「**添加到主屏幕**」→ 桌面出现图标，点开全屏运行，可离线使用。
+首次打开需联网加载一次（Service Worker 缓存全部资源），之后再打开无需网络。
+
+> 仓库：`https://github.com/K12educate/k12-learning-tool`（public）。以后改内容：改本地文件 → `git add -A && git commit -m "update" && git push`，几分钟内 Pages 自动更新。
+> 注意：令牌仅用于本次推送，已从 git 配置中移除；如需再次推送，请到 GitHub → Settings → Developer settings → Personal access tokens 重新生成（勾 repo 权限）。
+
+---
+
 ## 一、本地预览（电脑）
 
 在项目目录执行：
