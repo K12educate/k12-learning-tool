@@ -1,1 +1,21 @@
-Lyog5LqR5pyN5Yqh5Yid5aeL5YyW77ya5omA5pyJ6YWN572u5Z2H5Li65YWs5byA6YWN572u77yM5p2l6IeqIFdvcmtCdWRkeSDkupHmnI3liqHnmoQgcHVibGljQ29uZmlnICovCihmdW5jdGlvbiAoKSB7CiAgJ3VzZSBzdHJpY3QnOwoKICB2YXIgQ09ORklHID0gewogICAgZW5kcG9pbnQ6ICdodHRwczovL2sxMi1sZWFybmluZy10b29sLmFwcC53b3JrYnVkZHkuaG9zdCcsCiAgICBvYXV0aFJlbGF5QmFzZVVybDogJ2h0dHBzOi8vd3d3LndvcmtidWRkeS5jbi92Mi9hcy9nZW5pZS1iYWFzL29hdXRoJywKICAgIHB1Ymxpc2hhYmxlS2V5OiAnd2Jwa19oN0FDa3BPaWU1M2VvUHFVeFNPQWlNXzJyT2hiVU9SNjRHQlFJOW0yN0Y4blBoYTdXWmVEcklNJwogIH07CgogIGZ1bmN0aW9uIGluaXQoKSB7CiAgICBpZiAoIXdpbmRvdy5Xb3JrQnVkZHlDbG91ZCkgcmV0dXJuIGZhbHNlOwogICAgd2luZG93LksxMl9DTE9VRCA9IHdpbmRvdy5Xb3JrQnVkZHlDbG91ZC5jcmVhdGVXb3JrQnVkZHlDbG91ZChDT05GSUcpOwogICAgcmV0dXJuIHRydWU7CiAgfQoKICAvLyBDRE4g6ISa5pys5Y+v6IO95bCa5pyq5Yqg6L295a6M5oiQ77yM562JIGxvYWQg5LqL5Lu25YaN5Yid5aeL5YyW5LiA5qyhCiAgaWYgKCFpbml0KCkpIHsKICAgIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCdsb2FkJywgaW5pdCk7CiAgfQp9KSgpOwo=
+/* 云服务初始化：所有配置均为公开配置，来自 WorkBuddy 云服务的 publicConfig */
+(function () {
+  'use strict';
+
+  var CONFIG = {
+    endpoint: 'https://k12-learning-tool.app.workbuddy.host',
+    oauthRelayBaseUrl: 'https://www.workbuddy.cn/v2/as/genie-baas/oauth',
+    publishableKey: 'wbpk_h7ACkpOie53eoPqUxSOAiM_2rOhbUOR64GBQI9m27F8nPha7WZeDrIM'
+  };
+
+  function init() {
+    if (!window.WorkBuddyCloud) return false;
+    window.K12_CLOUD = window.WorkBuddyCloud.createWorkBuddyCloud(CONFIG);
+    return true;
+  }
+
+  // CDN 脚本可能尚未加载完成，等 load 事件再初始化一次
+  if (!init()) {
+    window.addEventListener('load', init);
+  }
+})();

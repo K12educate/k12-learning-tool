@@ -1,1 +1,186 @@
-IyBLMTIg5a2m5Lmg5bel5YW377yISDUgLyBQV0HvvIkKCuaJi+acuuWPr+eUqOeahOWtpuS5oOW3peWFt++8jOe6r+WJjeerr+OAgeWujOWFqOemu+e6v+OAgSoqMCDlhYMqKuOAguWKn+iDve+8mueroOiKguiusuino++8iOWQq+WKqOeUu++8ieOAgeeroOiKgue7g+S5oOOAgemUmemimOacrOOAgee7vOWQiOivleWNt+OAgeWtpuaDhee7n+iuoeOAgeeWkemavuetlOeWkeOAggoKIyMg5LiJ56eN5L2/55So5pa55byPCgp8IOaWueW8jyB8IOmAguWQiCB8IOahjOmdouWbvuaghyB8IOivtOaYjiB8CnwtLS18LS0tfC0tLXwtLS18CnwgKirikaAg5a6J6KOFIEFQS++8iOaOqOiNkOWuieWNk++8iSoqIHwg5Y2O5Li6L+Wwj+exsy9PUFBPL3Zpdm8g562J6Ieq5bim5rWP6KeI5Zmo55So5oi3IHwg4pyFIOW/heWumuaciSB8IOingeS4i+aWueOAjEFQSyDlronoo4XjgI3vvIzoo4XlrozmmK/nnJ/mraPnmoQgQXBwIHwKfCAqKuKRoSDnvZHpobXniYggKyDmt7vliqDliLDmoYzpnaIqKiB8IENocm9tZS9FZGdl44CBaVBob25lIFNhZmFyaSB8IOKche+8iENocm9tZe+8ie+8j+aJi+WKqOW8leWvvO+8iGlPU++8iSB8IOingeWumOe9kemTvuaOpSB8CnwgKirikaIg55u05o6l5omT5byA572R6aG1KiogfCDkuLTml7bkvZPpqowgfCDigJQgfCDlrpjnvZHpk77mjqXnm7TmjqXnlKggfAoKPiDor7TmmI7vvJrljY7kuLov5bCP57GzL09QUE8vdml2byDnrYkqKuaJi+acuuiHquW4pua1j+iniOWZqOayoeacieecn+ato+WunueOsCBQV0Eg5a6J6KOFKirvvIwi5re75Yqg5Yiw5qGM6Z2iIuW+gOW+gOWPquaYr+e9keWdgOW/q+aNt+aWueW8j+aIlumdmem7mOWksei0peOAgui/meS6m+acuuWei+ivt+eUqCBBUEsg5pa55byP44CCCgojIyDlhoXlrrnopobnm5bvvIjkurrmlZnniYggwrcg5YWoIEs577yJCgp8IOWtpuautSB8IOimhuebliB8IOefpeivhueCuSB8IOmimOebriB8CnwtLS18LS0tfC0tLXwtLS18Cnwg5bCP5a2mIDEtNiDlubTnuqcgfCDkuIrkuIvlhozlhajpg6jljZXlhYMgfCA5NCB8IDE4MiB8Cnwg5Yid5LitIDctOSDlubTnuqcgfCDkuIrkuIvlhozlhajpg6jljZXlhYPvvIjlkKvkuIDlhYPkuozmrKHmlrnnqIvnsr7orrLvvIkgfCAzNSB8IDExNyB8CnwgKirlkIjorqEqKiB8IHwgKioxMjkqKiB8ICoqMjk5KiogfAoKLSDpopjnm67pmr7luqblgY/pmr7mi5Tpq5jvvIjnjovmnJ3pnJ7po47moLzvvInvvJrln7rnoYDnuqYgMzAl44CB5o+Q5Y2H57qmIDQwJeOAgemavumimOe6piAzMCUKLSDmr4/pgZPpopjmnInorrLmgJ3ot6/nmoTor6bnu4bop6PmnpDvvIzpmr7popjmjpLlnKjnu4PkuaDmnIDlkI7lubbluKbjgJDpmr7popjjgJHmoIforrAKLSA1OSDkuKrnn6Xor4bngrnphY3liqjnlLvmvJTnpLrvvIzliqjnlLvoh6rliqjmkq3mlL7kuIDpgY3lkI7lj6/miYvliqjljZXmraUv6YeN5pKtCi0g5Y+m5pyJIDYg5p2h55aR6Zq+6Zeu562U77yI6aKE572u6Zeu562U5bqT77yM5LiN6Iqx6ZKx6LCDIEFJ77yJCgojIyDlm77lvaLliqjnlLvlupPvvIjwn46sIOWbvuW9oiBUYWLvvIkKCuWPguiAg+WHoOS9leW3peWFtyBBcHAg55qE5YGa5rOV77yaKirliIbnsbvlm77moIfnvZHmoLwg4oaSIOeCueW8gOWFqOWxj+a8lOekuuWZqCoq44CC5YWxICoqODUg5Liq5ryU56S65bel5YW344CBOSDlpKfliIbnsbsqKu+8jOimhuebluWwj+WInemrmOOAggoKPiDor7TmmI7vvJoqKuS4jeaYr+WFqOmDqOmDveaYryAzRCoq44CC5Y+q5pyJ44CM56uL5L2T5Zu+5b2i44CNMTAg5Liq5pivIFdlYkdMIOecn+S4iee7tOOAgeWPr+aLluaLveaXi+i9rO+8m+WFtuS9mSA3NSDkuKrmmK8gMkQg5Yqo5oCB5ryU56S677yI5bmz6Z2i5Zu+5b2i44CB5Ye95pWw5Zu+5YOP44CB57uf6K6h5Zu+6KGo44CB5YWs5byP5a6a55CG562J5pys5p2l5bCx5piv5LqM57u05YaF5a6577yM55SoIDJEIOWKqOeUu+abtOa4heaZsO+8ieOAggoKfCDliIbnsbsgfCDmlbDph48gfCDlhoXlrrkgfAp8LS0tfC0tLXwtLS18Cnwg5bmz6Z2i5Zu+5b2iIHwgMTEgfCDmraPmlrnlvaLjgIHplb/mlrnlvaLjgIHkuInop5LlvaLjgIHlubPooYzlm5vovrnlvaLjgIHmoq/lvaLjgIHoj7HlvaLjgIHlnIbjgIHmiYflvaLjgIHlnIbnjq/jgIHmraPlpJrovrnlvaLjgIHnu4TlkIjlm77lvaIgfAp8IOeri+S9k+WbvuW9oiB8IDEwIHwg5q2j5pa55L2T44CB6ZW/5pa55L2T44CB5ZyG5p+x44CB5ZyG6ZSl44CB55CD44CB5qOx5p+x44CB5qOx6ZSl44CB5ZyG5Y+w44CB5ZyG546v5L2T44CB57uE5ZCI5L2T77yIKirnnJ8gM0Qg5Y+v5ouW5ou95peL6L2sKirvvIkgfAp8IOWbvuW9ouWPmOaNoiB8IDYgfCDlubPnp7vjgIHml4vovazjgIHovbTlr7nnp7DjgIHkuK3lv4Plr7nnp7DjgIHnm7jkvLzjgIHkvY3kvLwgfAp8IOWxleW8gOS4juinhuWbviB8IDYgfCDmraPmlrnkvZMgMTEg56eN5bGV5byA5Zu+44CB6ZW/5pa55L2TL+WchuafsS/lnIbplKXlsZXlvIDjgIHkuInop4blm77jgIHmiKrpnaIgfAp8IOWHveaVsOWbvuWDjyB8IDEwIHwg5LiA5qyh44CB5LqM5qyh44CB5Y+N5q+U5L6L44CB5oyH5pWw44CB5a+55pWw44CB5bmC44CB5q2j5bym44CB5L2Z5bym44CB5q2j5YiH44CB57ud5a+55YC8IHwKfCDop6PmnpDlh6DkvZUgfCA1IHwg55u057q/44CB5ZyG44CB5qSt5ZyG44CB5Y+M5puy57q/44CB5oqb54mp57q/IHwKfCDnu5/orqHlm77ooaggfCA1IHwg5p2h5b2i44CB5oqY57q/44CB5omH5b2i44CB55u05pa55Zu+44CB5pWj54K55Zu+IHwKfCDlh6DkvZXlrprnkIYgfCA2IHwg5Yu+6IKh5a6a55CG44CB5LiJ6KeS5b2i5YaF6KeS5ZKM44CB5ZyG5ZGo6KeS44CB5Z6C5b6E5a6a55CG44CB55u45Ly85LiJ6KeS5b2i44CB6ZSQ6KeS5LiJ6KeS5Ye95pWwIHwKfCDlhazlvI/lrprnkIYgfCAyNiB8IOWwj+Wtpui/kOeul+W+iy/liIbmlbAv55m+5YiG5pWwL+W5s+Wdh+aVsO+8m+S5mOazleWFrOW8j+aLvOWbvuOAgemFjeaWueaxguagueOAgeWIpOWIq+W8j+OAgeaWueeoi+e7hOOAgeS4jeetieW8j++8m+Wdh+WAvOS4jeetieW8j+OAgeaVsOWIl+OAgeWQjOinkuS4ieinkuOAgeS6jOWAjeinkuOAgeato+S9meW8puWumueQhuOAgeWQkemHjy/lpI3mlbDjgIHlr7zmlbAv5a6a56ev5YiG44CB5LqM6aG55byP5a6a55CGIHwKCioq5YWs5byP5a6a55CG5Y+v6KeG5YyWKirlnYfkuLrliqjnlLvmjqjlr7zogIzpnZ7pnZnmgIHmloflrZfvvIzkvovlpoLvvJrkuZjms5XliIbphY3lvovnlKjlvanoibLngrnpmLXliIblnZfvvIzlrozlhajlubPmlrkv5bmz5pa55beu55So6Z2i56ev5ou85Z2X5ou85ZCI77yM5LiA5YWD5LqM5qyh5pa556iL55So5oqb54mp57q/5qCH5Ye66aG254K55LiO5qC577yM5a6a56ev5YiG55SoIDE4IOS4quWwj+efqeW9oumAvOi/keabsui+uemdouenr++8jOadqOi+ieS4ieinkumAkOihjOeUn+aIkOS6jOmhueW8j+ezu+aVsOOAggoKKirmvJTnpLrlmajkuqTkupIqKu+8muaMieWtpuautS/liIbnsbvnrZvpgIkg4oaSIOeCueWbvuagh+i/m+WFpSDihpIg572R5qC86IOM5pmvICsg6Ieq5Yqo5Yqo55S7IOKGkiDmi5bliqjml4vovazvvIjku4UgM0TvvIkvIOaLluaXtumXtOi9tOmAkOW4p+eciyAvIOaLiea7keWdl+WunuaXtuaUueWPguaVsCDihpIg5q+P5Liq5Zu+5b2i6ZmE55+l6K+G54K55o+Q56S644CCCgoqKuWFvOWuueaApyoq77yaM0Qg5LyY5YWI55SoIFdlYkdMIOecn+S4iee7tO+8iFRocmVlLmpz77yJ77yb6K6+5aSH5LiN5pSv5oyB5pe26Ieq5Yqo6ZmN57qn5Li6IDJEIOaKleW9see7mOWItu+8jOiAgeaJi+acuuS5n+iDveeci+OAguWFrOW8j+WumueQhua8lOekuuS4uiBDYW52YXMgMkTjgILlhajpg6jnprvnur/lj6/nlKjjgIIKCj4g5paw5aKe5Zu+5b2i5Y+q6ZyA5ZyoIGBkYXRhL2dyYXBoaWNzLWRhdGEuanNgIOWKoOS4gOadoeaVsOaNru+8iOexu+Wei+WhqyBgc2hhcGUyZGAvYHNvbGlkM2RgL2B0cmFuc2Zvcm1gL2B1bmZvbGRgL2BmdW5jdGlvbmAvYGFuYWx5dGljYC9gc3RhdGAvYHRoZW9yZW1gL2Bmb3JtdWxhYO+8ie+8jOW4uOinhOWbvuW9ouaXoOmcgOaUueW8leaTjuS7o+eggeOAggoKIyMg5pWZ5p2Q54mI5pys5qGG5p62CgrpppbpobXnrKzkuIDmoI/mmK8qKuaVmeadkOeJiOacrCoq77ya5Lq65pWZ54mI77yI5bey5LiK57q/77yJ44CB6IuP5pWZ54mIIC8g5YyX5biI5aSn54mIIC8g5Y2O5biI5aSn54mIIC8g6K+R5p6X54mI77yI5pi+56S6IuabtOaWsOS4rSLvvInjgIIK6K+t5paH44CB6Iux6K+t5a2m56eR5ZCM5qC35pi+56S6IuabtOaWsOS4rSLljaDkvY3jgILngrnlh7vljaDkvY3ljaHniYfkuIrnmoQi5YWI5Y6755yL55yL5bey5LiK57q/5YaF5a65IuWPr+S4gOmUruWbnuWIsOS6uuaVmeeJiOaVsOWtpuOAggoK5Lul5ZCO6KGl5p+Q5Liq54mI5pys55qE5YaF5a655pe277yM55WM6Z2i5LiN55So5pS577yaCgoxLiDlnKjlr7nlupTlubTnuqfmlbDmja7mlofku7bph4znu5nnq6DoioLliqAgYHZlcnNpb246ICdzaidg77yI6IuP5pWZ54mI77yJ77ybCjIuIOWcqCBgZGF0YS9kYXRhLmpzYCDnmoQgYHZlcnNpb25zYCDph4zmioror6XniYjmnKwgYHN0YXR1c2Ag5LuOIGAndXBkYXRpbmcnYCDmlLnmiJAgYCdyZWFkeSdg77ybCjMuIOWIt+aWsOWNs+WPr++8jOivpeeJiOacrOeroOiKguiHquWKqOWHuueOsOWcqOmmlumhte+8jOacquS4iue6v+aXtuS4jeS8mui/m+WFpee7g+S5oOWSjOivleWNt+OAggoKLS0tCgojIyBBUEsg5a6J6KOF77yI5a6J5Y2T5o6o6I2Q77yM5qGM6Z2i5Zu+5qCH5b+F5a6a55Sf5oiQ77yJCgrmlofku7bvvJpgYXBrL0sxMuWtpuS5oOW3peWFty5hcGtg77yINC4xIE1C77yM5pSv5oyBIEFuZHJvaWQgNi4wIOWPiuS7peS4iu+8ieOAggoKKirlj5Hnu5nliKvkurrlronoo4XnmoTmraXpqqQqKu+8mgoxLiDmioogQVBLIOaWh+S7tuWPkee7meWvueaWue+8iOW+ruS/oS9RUS/nvZHnm5jlnYflj6/vvIkKMi4g5a+55pa55Zyo5omL5py65LiK54K55Ye75paH5Lu2IOKGkiDns7vnu5/mj5DnpLoi5pyq55+l5p2l5rqQ5bqU55SoIu+8jOmAiSoq5YWB6K64L+e7p+e7reWuieijhSoqCiAgIC0g5Y2O5Li677ya6K6+572uIOKGkiDlronlhajlkozpmpDnp4Eg4oaSIOabtOWkmuWuieWFqOiuvue9riDihpIg5a6J6KOF5pyq55+l5bqU55SoIOKGkiDlhYHorrgKICAgLSDlsI/nsbPvvJrorr7nva4g4oaSIOW6lOeUqOiuvue9riDihpIg5o6I5p2D566h55CGIOKGkiDlronoo4XmnKrnn6XlupTnlKgg4oaSIOWFgeiuuAogICAtIE9QUE8vdml2b++8muWuieijheaXtuaMieaPkOekuuaJk+W8gCLlhYHorrjlronoo4XmnKrnn6XmnaXmupAiCjMuIOijheWujOahjOmdouWHuueOsOOAjCoqSzEy5a2m5Lmg5bel5YW3KirjgI3lm77moIfvvIzngrnlvIDlhajlsY/ov5DooYzvvIwqKuWujOWFqOemu+e6v+WPr+eUqCoqCjQuIEFQSyDph4zkuI3kvJrlho3lvLki5re75Yqg5Yiw5qGM6Z2iIuaPkOekuu+8iOacrOi6q+WwseaYryBBcHDvvIkKCj4gQVBLIOaYr+iwg+ivleetvuWQjeeJiO+8iGRlYnVnIGJ1aWxk77yJ77yM5Y+v5q2j5bi45a6J6KOF5L2/55So77yb5aaC6ZyA5LiK5p625bqU55So5ZWG5bqX5omN6ZyA6KaB5q2j5byP562+5ZCN44CCCj4g5pWw5o2u5LiO572R6aG154mIKirkuI3kupLpgJoqKu+8iOWQhOiHquWtmOWcqOacrOacuu+8ie+8m0FQSyDniYjmoLjlv4PlrabkuaDlip/og73lhajpg6jmnKzlnLDlj6/nlKjvvIzkuI3kvp3otZbnvZHnu5zjgIIKCi0tLQoKIyMg5bey6YOo572y5LiK57q/77yI572R6aG154mI77yJCgoqKuato+W8j+iuv+mXruWcsOWdgO+8iOW4pueZu+W9le+8ie+8mmh0dHBzOi8vazEyLWxlYXJuaW5nLXRvb2wuYXBwLndvcmtidWRkeS5ob3N0Lz9zaGFyZWNvZGU9Nk1NQ0NQS1RCNCoqCgo+IOaXp+WcsOWdgCBgaHR0cHM6Ly9rMTJlZHVjYXRlLmdpdGh1Yi5pby9rMTItbGVhcm5pbmctdG9vbC9gIOS7jeWPr+eUqO+8jOS9hioq5rKh5pyJ55m75b2V5ZKM5LqR56uv5L+d5a2YKirjgILor7fmlLnnlKjkuIrpnaLnmoTmlrDlnLDlnYDjgIIKCioq55m75b2VKirvvJrov5vlhaXjgIzmiJHnmoTjgI3ihpIg54K544CM55m75b2V44CN4oaSIOi+k+aJi+acuuWPtyDihpIg6I635Y+W6aqM6K+B56CBIOKGkiDnmbvlvZUv5rOo5YaM44CC5pyq5rOo5YaM5Y+356CB6aqM6K+B5ZCO6Ieq5Yqo5Yib5bu66LSm5Y+377yM6LSm5Y+35L+h5oGv5L+d5a2Y5Zyo5LqR56uv44CCCgoqKua3u+WKoOWIsOahjOmdoioq77ya6aaW5qyh5omT5byA77yI5pyq5a6J6KOF5pe277yJ5LyaKirkuLvliqjlvLnlh7rnoa7orqTmoYYqKuOAjOa3u+WKoOWIsOahjOmdou+8jOWDjyBBcHAg5LiA5qC355So44CN77yM54K544CM56uL5Y2z5re75Yqg44CN55u05o6l5ZSk6LW357O757uf5a6J6KOF5qGG77yI5a6J5Y2TL0Nocm9tZe+8ieaIluaYvuekuuaTjeS9nOatpemqpOW8leWvvO+8iGlQaG9uZS9pUGFk77yJ77yb54K544CM5pqC5LiN5re75Yqg44CN5ZCOIDcg5aSp5YaF5LiN5YaN5omT5omw44CC6aaW6aG16aG26YOo55qE44CM8J+TsiDmt7vliqDliLDmoYzpnaLjgI3mjInpkq7lj6/pmo/ml7blho3mrKHllKTotbfnoa7orqTmoYbjgILmoYzpnaLlm77moIflj6/lhajlsY/ov5DooYzjgIHnprvnur/kvb/nlKjjgIIKCioq5YaF5a655pu05paw5Lya5ZCM5q2l57uZ5omA5pyJ55So5oi3KirvvJrnvJPlrZjnrZbnlaXmmK/ogZTnvZHkvJjlhYjvvIznur/kuIrkuIDmm7TmlrDvvIzliKvkurrmiZPlvIDlsLHmmK/mlrDniYjvvJvmlq3nvZHml7bmiY3nlKjmnKzlnLDnvJPlrZjjgIIKCj4gR2l0SHViIOS7k+W6k+S7jeS/neeVme+8mmBodHRwczovL2dpdGh1Yi5jb20vSzEyZWR1Y2F0ZS9rMTItbGVhcm5pbmctdG9vbGDjgILkvYbluKbnmbvlvZXnmoTmraPlvI/niYjku6UgV29ya0J1ZGR5IOmTvuaOpeS4uuWHhuOAggoKLS0tCgojIyDkuIDjgIHmnKzlnLDpooTop4jvvIjnlLXohJHvvIkKCuWcqOmhueebruebruW9leaJp+ihjO+8mgoKYGBgYmFzaApweXRob24gLW0gaHR0cC5zZXJ2ZXIgODA5OQpgYGAKCua1j+iniOWZqOaJk+W8gCBgaHR0cDovLzEyNy4wLjAuMTo4MDk5YOOAggoKPiDms6jmhI/vvJrkuI3opoHnm7TmjqXlj4zlh7sgaW5kZXguaHRtbO+8iGZpbGU6Ly8g5Y2P6K6u5LiLIFNlcnZpY2UgV29ya2VyIOS4jeeUn+aViO+8ieOAgueUqOacrOWcsOacjeWKoeWZqOaIlue6v+S4iuaJmOeuoeWNs+WPr+OAggoKLS0tCgojIyDkuozjgIHmiYvmnLrkuIrmgI7kuYjnlKjvvIgzIOenjeaWueW8j++8jOWFqOmDqOWFjei0ue+8iQoKIyMjIOaWueW8jyBB77ya5Lyg5Yiw5YWN6LS55omY566h77yI5o6o6I2Q77yM5Y+v5re75Yqg5Yiw5Li75bGP5bmV77yJCgoxLiDms6jlhozkuIDkuKrlhY3otLnmiZjnrqHotKblj7fvvIzmjqjojZAgKipHaXRIdWIgUGFnZXMqKu+8iGdpdGh1Yi5jb23vvInmiJYgKipHaXRlZSBQYWdlcyoq77yIZ2l0ZWUuY29t77yM5Zu95YaF6K6/6Zeu5b+r77yJ44CCCjIuIOaWsOW7uuS7k+W6k++8jOaKiuacrOmhueebrioq5pW05Liq5paH5Lu25aS5KirnmoTlhoXlrrnkuIrkvKDkuIrljrvvvIjkuI3mmK/kuIrkvKDmlofku7blpLnmnKzouqvvvIzmmK/ph4zpnaLnmoQgaW5kZXguaHRtbOOAgWNzc+OAgWpz44CBZGF0YeOAgWljb25z44CBbWFuaWZlc3QuanNvbuOAgXN3Lmpz77yJ44CCCjMuIOWcqOS7k+W6k+iuvue9rumHjOW8gOWQryBQYWdlc++8jOW+l+WIsOW9ouWmgiBgaHR0cHM6Ly/kvaDnmoTnlKjmiLflkI0uZ2l0aHViLmlvL+S7k+W6k+WQjS9gIOeahOmTvuaOpeOAggo0LiDmiYvmnLrmtY/op4jlmajmiZPlvIDov5nkuKrpk77mjqUg4oaSIOiPnOWNlemHjOmAieOAjCoq5re75Yqg5Yiw5Li75bGP5bmVKirjgI3ihpIg5qGM6Z2i5LiK5Ye6546w5Zu+5qCH77yM54K55byA5Y2z5YWo5bGP6L+Q6KGM77yM5YOPIEFwcCDkuIDmoLfjgIIKCiMjIyDmlrnlvI8gQu+8muWQjOS4gCBXaUZpIOS4i+aJi+acuuebtOaOpeiuv+mXrueUteiEkQoKMS4g55S16ISR5omn6KGMIGBweXRob24gLW0gaHR0cC5zZXJ2ZXIgODA5OWDjgIIKMi4g5p+l55S16ISR5bGA5Z+f572RIElQ77yIV2luZG93cyDnlKggYGlwY29uZmlnYCDnnIsgSVB2NCDlnLDlnYDvvIzlpoIgMTkyLjE2OC4xLjEw77yJ44CCCjMuIOaJi+acuuWSjOeUteiEkei/nuWQjOS4gCBXaUZp77yM5omL5py65rWP6KeI5Zmo5omT5byAIGBodHRwOi8vMTkyLjE2OC4xLjEwOjgwOTlg44CCCjQuIOmAguWQiOS4tOaXtua8lOekuu+8m+eUteiEkeWFs+acuuWQjuS4jeWPr+eUqOOAggoKIyMjIOaWueW8jyBD77ya55u05o6l5oqK5paH5Lu25aS55Lyg5Yiw5omL5py6CgrmiormlbTkuKrpobnnm67mlofku7blpLnkvKDliLDmiYvmnLrvvIjlvq7kv6Hmlofku7bkvKDovpPliqnmiYsv572R55uY5Z2H5Y+v77yJ77yM55So5pSv5oyB5pys5Zyw572R6aG155qE5rWP6KeI5Zmo5omT5byAIGluZGV4Lmh0bWzjgILlip/og73lj6/nlKjvvIzkvYbjgIzmt7vliqDliLDkuLvlsY/luZXjgI3lkoznprvnur/nvJPlrZjlj6/og73lj5fpmZDjgIIKCi0tLQoKIyMg5LiJ44CB5pWw5o2u5LiO6ZqQ56eBCgotIOaJgOacieetlOmimOiusOW9leOAgemUmemimOOAgeWtpuS5oOi/m+W6puWtmOWcqCoq5omL5py65rWP6KeI5Zmo5pys5ZywKirvvIhsb2NhbFN0b3JhZ2XvvInvvIzkuI3kuIrkvKDku7vkvZXmnI3liqHlmajjgIIKLSDjgIzmiJHnmoTjgI3pobXlj68qKuWvvOWHuuaVsOaNrioq77yISlNPTiDlpIfku73vvInlkowqKua4heepuuaVsOaNrioq44CCCi0g5o2i5omL5py65oiW5riF5rWP6KeI5Zmo5pWw5o2u5Lya5Lii5aSx6K6w5b2V77yM6YeN6KaB5pWw5o2u6K6w5b6X5YWI5a+85Ye65aSH5Lu944CCCgotLS0KCiMjIOWbm+OAgeWQjue7reaAjuS5iOaJqeWxleWGheWuue+8iOS4jeeUqOaUueS7o+eggee7k+aehO+8iQoK5omT5byAIGBkYXRhL2RhdGEuanNg77yM5oyJ546w5pyJ5qC85byP6L+95Yqg5Y2z5Y+v77yaCgotICoq5Yqg5a2m56eRL+WtpuautSoq77ya5ZyoIGBzdGFnZXNgIOaVsOe7hOmHjOWvueW6lOS9jee9rui/veWKoCBgc3ViamVjdHNgIOaIliBgY2hhcHRlcnNg44CCCi0gKirliqDnq6DoioIqKu+8muWcqOafkOS4qiBgc3ViamVjdC5jaGFwdGVyc2Ag6YeM6L+95Yqg5LiA5Liq5a+56LGh77yM5YyF5ZCrIGBpZGDjgIFgbmFtZWDjgIFgZ3JhZGVg44CBYGRlc2Ng44CBYGtub3dsZWRnZWDvvIjnn6Xor4bngrnmlbDnu4TvvInjgIFgcXVlc3Rpb25zYO+8iOmimOebruaVsOe7hO+8ieOAggotICoq5Yqg6aKY55uuKirvvJrpopjlnovmlK/mjIEgYHNpbmdsZWDvvIjljZXpgInvvIxhbnN3ZXIg5aGr6YCJ6aG557Si5byVIDAvMS8y4oCm77yJ44CBYGZpbGxg77yI5aGr56m677yMYW5zd2VyIOWhq+WPr+aOpeWPl+eahOetlOahiOaVsOe7hO+8ieOAgWBqdWRnZWDvvIjliKTmlq3vvIxhbnN3ZXIg5aGrIHRydWUvZmFsc2XvvInjgIJgbWlzdGFrZVR5cGVgIOWhqyBgY29uY2VwdGAvYGNhbGNgL2ByZWFkaW5nYC9gbWV0aG9kYCDkuYvkuIDjgIIKLSAqKuWKoOmXruetlCoq77ya5ZyoIGBmYXFgIOaVsOe7hOi/veWKoCBgeyJxIjoi6Zeu6aKYIiwia2V5d29yZHMiOlsi5YWz6ZSu6K+NIl0sImEiOiLnrZTmoYgifWDjgIIKLSAqKuWKoOWKqOeUuyoq77ya55+l6K+G54K55a+56LGh55qEIGBhbmltYCDloasgYGNvbXBsZXRlLXNxdWFyZWAg5oiWIGBkZWx0YWDvvIzmiJbnlKggYGFuaW1TdGVwc2Ag5pWw57uE6Ieq5a6a5LmJ5q+P5LiA5q2l55S76Z2i77yI5o6o6I2Q77yM5LiN55So5pS55Luj56CB77yJ44CCCi0gKirliqDmlZnmnZDniYjmnKwqKu+8muingeS4iuaWhyLmlZnmnZDniYjmnKzmoYbmnrYi5LiJ5q2l77yM5peg6ZyA5pS555WM6Z2i5Luj56CB44CCCgotLS0KCiMjIOS6lOOAgeaWh+S7tue7k+aehAoKYGBgCmsxMi10b29sLwrilJzilIDilIAgaW5kZXguaHRtbCAgICAgICAgICDpobXpnaLnu5PmnoQK4pSc4pSA4pSAIG1hbmlmZXN0Lmpzb24gICAgICAgUFdBIOmFjee9ru+8iOa3u+WKoOWIsOS4u+Wxj+W5leOAgeWFqOWxj++8iQrilJzilIDilIAgc3cuanMgICAgICAgICAgICAgICDnprvnur/nvJPlrZgK4pSc4pSA4pSAIGNzcy9zdHlsZS5jc3MgICAgICAg56e75Yqo56uv5qC35byPCuKUnOKUgOKUgCBqcy9hcHAuanMgICAgICAgICAgIOWFqOmDqOWKn+iDvemAu+i+kQrilJzilIDilIAganMvY2xvdWQuanMgICAgICAgICDkupHmnI3liqHliJ3lp4vljJbvvIjlhazlvIDphY3nva7vvIkK4pSc4pSA4pSAIGpzL2F1dGguanMgICAgICAgICAg55m75b2V5qih5Z2X77yI5omL5py65Y+36aqM6K+B56CB77yJCuKUnOKUgOKUgCBqcy9jbG91ZC1zZGsuZ2xvYmFsLmpzICDkupHmnI3liqEgU0RL77yI5pys5Zyw5YaF572u77yM5LiN5L6d6LWWIENETu+8iQrilJzilIDilIAganMvdGhyZWUubWluLmpzICAgICBUaHJlZS5qcyAzRCDlvJXmk47vvIjmnKzlnLDlhoXnva7vvIznprvnur/lj6/nlKjvvIkK4pSc4pSA4pSAIGpzL2dyYXBoaWNzLmpzICAgICAg5Zu+5b2i5Yqo55S75bqT5Li75qGG5p62ICsgMkQg5riy5p+T5byV5pOOCuKUnOKUgOKUgCBqcy9ncmFwaGljczNkLmpzICAgIDNEIOeri+S9k+WbvuW9oua4suafk++8iFdlYkdMICsgMkQg6ZmN57qn5YW85a6577yJCuKUnOKUgOKUgCBkYXRhLwrilIIgICDilJzilIDilIAgZGF0YS5qcyAgICAgICAgIOS4u+mqqOaetuOAgeeJiOacrOebruW9leOAgeS4gOWFg+S6jOasoeaWueeoi+eyvuiusuOAgemXruetlOW6kwrilIIgICDilJzilIDilIAgZ3JhcGhpY3MtZGF0YS5qcyAg5Zu+5b2i5Yqo55S75bqTIDg1IOS4quW3peWFt+eahOaVsOaNru+8iDkg5aSn5YiG57G777yJCuKUgiAgIOKUnOKUgOKUgCBwcmltYXJ5LWcxLmpzIH4gcHJpbWFyeS1nNi5qcyAgIOWwj+WtpuWQhOW5tOe6p+aVsOaNrgrilIIgICDilJTilIDilIAganVuaW9yLWc3LmpzIH4ganVuaW9yLWc5LmpzICAgICDliJ3kuK3lkITlubTnuqfmlbDmja4K4pSc4pSA4pSAIGljb25zLyAgICAgICAgICAgICAg5bqU55So5Zu+5qCHCuKUlOKUgOKUgCBSRUFETUUubWQgICAgICAgICAgIOacrOivtOaYjgpgYGAKCi0tLQoKIyMg5YWt44CB5LuOIEg1IOWNh+e6p+WIsOWwj+eoi+W6j++8iOS7peWQjumcgOimgeW+ruS/oeWFpeWPo+aXtu+8iQoK6L+Z5aWX5Luj56CB5LiN55So6YeN5YaZ77ya5rOo5YaM6K6k6K+B5bCP56iL5bqP5ZCO77yM55SoIGA8d2ViLXZpZXcgc3JjPSLkvaDnmoRINemTvuaOpSI+YCDljbPlj6/ltYzlhaXjgILmiJbkvb/nlKggVGFyby91bmktYXBwIOaKiumhtemdoui9rOaIkOWwj+eoi+W6j+WOn+eUn+mhtemdouOAguWfn+WQjemcgOW3suWkh+ahiO+8iEg1IOaJmOeuoeWcqCBHaXRIdWIgUGFnZXMg562J5aKD5aSW5pyN5Yqh5pe277yM5bCP56iL5bqPIHdlYi12aWV3IOacieWfn+WQjemZkOWItu+8jOWxiuaXtuWGjeiwg+aVtO+8ieOAggo=
+# K12 学习工具（H5 / PWA）
+
+手机可用的学习工具，纯前端、完全离线、**0 元**。功能：章节讲解（含动画）、章节练习、错题本、综合试卷、学情统计、疑难答疑。
+
+## 三种使用方式
+
+| 方式 | 适合 | 桌面图标 | 说明 |
+|---|---|---|---|
+| **① 安装 APK（推荐安卓）** | 华为/小米/OPPO/vivo 等自带浏览器用户 | ✅ 必定有 | 见下方「APK 安装」，装完是真正的 App |
+| **② 网页版 + 添加到桌面** | Chrome/Edge、iPhone Safari | ✅（Chrome）／手动引导（iOS） | 见官网链接 |
+| **③ 直接打开网页** | 临时体验 | — | 官网链接直接用 |
+
+> 说明：华为/小米/OPPO/vivo 等**手机自带浏览器没有真正实现 PWA 安装**，"添加到桌面"往往只是网址快捷方式或静默失败。这些机型请用 APK 方式。
+
+## 内容覆盖（人教版 · 全 K9）
+
+| 学段 | 覆盖 | 知识点 | 题目 |
+|---|---|---|---|
+| 小学 1-6 年级 | 上下册全部单元 | 94 | 182 |
+| 初中 7-9 年级 | 上下册全部单元（含一元二次方程精讲） | 35 | 117 |
+| **合计** | | **129** | **299** |
+
+- 题目难度偏难拔高（王朝霞风格）：基础约 30%、提升约 40%、难题约 30%
+- 每道题有讲思路的详细解析，难题排在练习最后并带【难题】标记
+- 59 个知识点配动画演示，动画自动播放一遍后可手动单步/重播
+- 另有 6 条疑难问答（预置问答库，不花钱调 AI）
+
+## 图形动画库（🎬 图形 Tab）
+
+参考几何工具 App 的做法：**分类图标网格 → 点开全屏演示器**。共 **85 个演示工具、9 大分类**，覆盖小初高。
+
+> 说明：**不是全部都是 3D**。只有「立体图形」10 个是 WebGL 真三维、可拖拽旋转；其余 75 个是 2D 动态演示（平面图形、函数图像、统计图表、公式定理等本来就是二维内容，用 2D 动画更清晰）。
+
+| 分类 | 数量 | 内容 |
+|---|---|---|
+| 平面图形 | 11 | 正方形、长方形、三角形、平行四边形、梯形、菱形、圆、扇形、圆环、正多边形、组合图形 |
+| 立体图形 | 10 | 正方体、长方体、圆柱、圆锥、球、棱柱、棱锥、圆台、圆环体、组合体（**真 3D 可拖拽旋转**） |
+| 图形变换 | 6 | 平移、旋转、轴对称、中心对称、相似、位似 |
+| 展开与视图 | 6 | 正方体 11 种展开图、长方体/圆柱/圆锥展开、三视图、截面 |
+| 函数图像 | 10 | 一次、二次、反比例、指数、对数、幂、正弦、余弦、正切、绝对值 |
+| 解析几何 | 5 | 直线、圆、椭圆、双曲线、抛物线 |
+| 统计图表 | 5 | 条形、折线、扇形、直方图、散点图 |
+| 几何定理 | 6 | 勾股定理、三角形内角和、圆周角、垂径定理、相似三角形、锐角三角函数 |
+| 公式定理 | 26 | 小学运算律/分数/百分数/平均数；乘法公式拼图、配方求根、判别式、方程组、不等式；均值不等式、数列、同角三角、二倍角、正余弦定理、向量/复数、导数/定积分、二项式定理 |
+
+**公式定理可视化**均为动画推导而非静态文字，例如：乘法分配律用彩色点阵分块，完全平方/平方差用面积拼块拼合，一元二次方程用抛物线标出顶点与根，定积分用 18 个小矩形逼近曲边面积，杨辉三角逐行生成二项式系数。
+
+**演示器交互**：按学段/分类筛选 → 点图标进入 → 网格背景 + 自动动画 → 拖动旋转（仅 3D）/ 拖时间轴逐帧看 / 拉滑块实时改参数 → 每个图形附知识点提示。
+
+**兼容性**：3D 优先用 WebGL 真三维（Three.js）；设备不支持时自动降级为 2D 投影绘制，老手机也能看。公式定理演示为 Canvas 2D。全部离线可用。
+
+> 新增图形只需在 `data/graphics-data.js` 加一条数据（类型填 `shape2d`/`solid3d`/`transform`/`unfold`/`function`/`analytic`/`stat`/`theorem`/`formula`），常规图形无需改引擎代码。
+
+## 教材版本框架
+
+首页第一栏是**教材版本**：人教版（已上线）、苏教版 / 北师大版 / 华师大版 / 译林版（显示"更新中"）。
+语文、英语学科同样显示"更新中"占位。点击占位卡片上的"先去看看已上线内容"可一键回到人教版数学。
+
+以后补某个版本的内容时，界面不用改：
+
+1. 在对应年级数据文件里给章节加 `version: 'sj'`（苏教版）；
+2. 在 `data/data.js` 的 `versions` 里把该版本 `status` 从 `'updating'` 改成 `'ready'`；
+3. 刷新即可，该版本章节自动出现在首页，未上线时不会进入练习和试卷。
+
+---
+
+## APK 安装（安卓推荐，桌面图标必定生成）
+
+文件：`apk/K12学习工具.apk`（4.1 MB，支持 Android 6.0 及以上）。
+
+**发给别人安装的步骤**：
+1. 把 APK 文件发给对方（微信/QQ/网盘均可）
+2. 对方在手机上点击文件 → 系统提示"未知来源应用"，选**允许/继续安装**
+   - 华为：设置 → 安全和隐私 → 更多安全设置 → 安装未知应用 → 允许
+   - 小米：设置 → 应用设置 → 授权管理 → 安装未知应用 → 允许
+   - OPPO/vivo：安装时按提示打开"允许安装未知来源"
+3. 装完桌面出现「**K12学习工具**」图标，点开全屏运行，**完全离线可用**
+4. APK 里不会再弹"添加到桌面"提示（本身就是 App）
+
+> APK 是调试签名版（debug build），可正常安装使用；如需上架应用商店才需要正式签名。
+> 数据与网页版**不互通**（各自存在本机）；APK 版核心学习功能全部本地可用，不依赖网络。
+
+---
+
+## 已部署上线（网页版）
+
+**正式访问地址（带登录）：https://k12-learning-tool.app.workbuddy.host/?sharecode=6MMCCPKTB4**
+
+> 旧地址 `https://k12educate.github.io/k12-learning-tool/` 仍可用，但**没有登录和云端保存**。请改用上面的新地址。
+
+**登录**：进入「我的」→ 点「登录」→ 输手机号 → 获取验证码 → 登录/注册。未注册号码验证后自动创建账号，账号信息保存在云端。
+
+**添加到桌面**：首次打开（未安装时）会**主动弹出确认框**「添加到桌面，像 App 一样用」，点「立即添加」直接唤起系统安装框（安卓/Chrome）或显示操作步骤引导（iPhone/iPad）；点「暂不添加」后 7 天内不再打扰。首页顶部的「📲 添加到桌面」按钮可随时再次唤起确认框。桌面图标可全屏运行、离线使用。
+
+**内容更新会同步给所有用户**：缓存策略是联网优先，线上一更新，别人打开就是新版；断网时才用本地缓存。
+
+> GitHub 仓库仍保留：`https://github.com/K12educate/k12-learning-tool`。但带登录的正式版以 WorkBuddy 链接为准。
+
+---
+
+## 一、本地预览（电脑）
+
+在项目目录执行：
+
+```bash
+python -m http.server 8099
+```
+
+浏览器打开 `http://127.0.0.1:8099`。
+
+> 注意：不要直接双击 index.html（file:// 协议下 Service Worker 不生效）。用本地服务器或线上托管即可。
+
+---
+
+## 二、手机上怎么用（3 种方式，全部免费）
+
+### 方式 A：传到免费托管（推荐，可添加到主屏幕）
+
+1. 注册一个免费托管账号，推荐 **GitHub Pages**（github.com）或 **Gitee Pages**（gitee.com，国内访问快）。
+2. 新建仓库，把本项目**整个文件夹**的内容上传上去（不是上传文件夹本身，是里面的 index.html、css、js、data、icons、manifest.json、sw.js）。
+3. 在仓库设置里开启 Pages，得到形如 `https://你的用户名.github.io/仓库名/` 的链接。
+4. 手机浏览器打开这个链接 → 菜单里选「**添加到主屏幕**」→ 桌面上出现图标，点开即全屏运行，像 App 一样。
+
+### 方式 B：同一 WiFi 下手机直接访问电脑
+
+1. 电脑执行 `python -m http.server 8099`。
+2. 查电脑局域网 IP（Windows 用 `ipconfig` 看 IPv4 地址，如 192.168.1.10）。
+3. 手机和电脑连同一 WiFi，手机浏览器打开 `http://192.168.1.10:8099`。
+4. 适合临时演示；电脑关机后不可用。
+
+### 方式 C：直接把文件夹传到手机
+
+把整个项目文件夹传到手机（微信文件传输助手/网盘均可），用支持本地网页的浏览器打开 index.html。功能可用，但「添加到主屏幕」和离线缓存可能受限。
+
+---
+
+## 三、数据与隐私
+
+- 所有答题记录、错题、学习进度存在**手机浏览器本地**（localStorage），不上传任何服务器。
+- 「我的」页可**导出数据**（JSON 备份）和**清空数据**。
+- 换手机或清浏览器数据会丢失记录，重要数据记得先导出备份。
+
+---
+
+## 四、后续怎么扩展内容（不用改代码结构）
+
+打开 `data/data.js`，按现有格式追加即可：
+
+- **加学科/学段**：在 `stages` 数组里对应位置追加 `subjects` 或 `chapters`。
+- **加章节**：在某个 `subject.chapters` 里追加一个对象，包含 `id`、`name`、`grade`、`desc`、`knowledge`（知识点数组）、`questions`（题目数组）。
+- **加题目**：题型支持 `single`（单选，answer 填选项索引 0/1/2…）、`fill`（填空，answer 填可接受的答案数组）、`judge`（判断，answer 填 true/false）。`mistakeType` 填 `concept`/`calc`/`reading`/`method` 之一。
+- **加问答**：在 `faq` 数组追加 `{"q":"问题","keywords":["关键词"],"a":"答案"}`。
+- **加动画**：知识点对象的 `anim` 填 `complete-square` 或 `delta`，或用 `animSteps` 数组自定义每一步画面（推荐，不用改代码）。
+- **加教材版本**：见上文"教材版本框架"三步，无需改界面代码。
+
+---
+
+## 五、文件结构
+
+```
+k12-tool/
+├── index.html          页面结构
+├── manifest.json       PWA 配置（添加到主屏幕、全屏）
+├── sw.js               离线缓存
+├── css/style.css       移动端样式
+├── js/app.js           全部功能逻辑
+├── js/cloud.js         云服务初始化（公开配置）
+├── js/auth.js          登录模块（手机号验证码）
+├── js/cloud-sdk.global.js  云服务 SDK（本地内置，不依赖 CDN）
+├── js/three.min.js     Three.js 3D 引擎（本地内置，离线可用）
+├── js/graphics.js      图形动画库主框架 + 2D 渲染引擎
+├── js/graphics3d.js    3D 立体图形渲染（WebGL + 2D 降级兼容）
+├── data/
+│   ├── data.js         主骨架、版本目录、一元二次方程精讲、问答库
+│   ├── graphics-data.js  图形动画库 85 个工具的数据（9 大分类）
+│   ├── primary-g1.js ~ primary-g6.js   小学各年级数据
+│   └── junior-g7.js ~ junior-g9.js     初中各年级数据
+├── icons/              应用图标
+└── README.md           本说明
+```
+
+---
+
+## 六、从 H5 升级到小程序（以后需要微信入口时）
+
+这套代码不用重写：注册认证小程序后，用 `<web-view src="你的H5链接">` 即可嵌入。或使用 Taro/uni-app 把页面转成小程序原生页面。域名需已备案（H5 托管在 GitHub Pages 等境外服务时，小程序 web-view 有域名限制，届时再调整）。

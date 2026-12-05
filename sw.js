@@ -1,1 +1,70 @@
-LyogU2VydmljZSBXb3JrZXLvvJrogZTnvZHkvJjlhYjvvIhuZXR3b3JrLWZpcnN077yJ77yM5L+d6K+B5YaF5a655pu05paw5Y2z5pe255Sf5pWI77yb5pat572R5Zue6YCA57yT5a2YICovCmNvbnN0IENBQ0hFX05BTUUgPSAnazEyLXRvb2wtdjknOwpjb25zdCBBU1NFVFMgPSBbCiAgJy4vJywKICAnLi9pbmRleC5odG1sJywKICAnLi9jc3Mvc3R5bGUuY3NzJywKICAnLi9qcy9hcHAuanMnLAogICcuL2RhdGEvZGF0YS5qcycsCiAgJy4vZGF0YS9wcmltYXJ5LWcxLmpzJywKICAnLi9kYXRhL3ByaW1hcnktZzIuanMnLAogICcuL2RhdGEvcHJpbWFyeS1nMy5qcycsCiAgJy4vZGF0YS9wcmltYXJ5LWc0LmpzJywKICAnLi9kYXRhL3ByaW1hcnktZzUuanMnLAogICcuL2RhdGEvcHJpbWFyeS1nNi5qcycsCiAgJy4vZGF0YS9qdW5pb3ItZzcuanMnLAogICcuL2RhdGEvanVuaW9yLWc4LmpzJywKICAnLi9kYXRhL2p1bmlvci1nOS5qcycsCiAgJy4vZGF0YS9ncmFwaGljcy1kYXRhLmpzJywKICAnLi9qcy90aHJlZS5taW4uanMnLAogICcuL2pzL2dyYXBoaWNzM2QuanMnLAogICcuL2pzL2dyYXBoaWNzLmpzJywKICAnLi9qcy9jbG91ZC1zZGsuZ2xvYmFsLmpzJywKICAnLi9qcy9jbG91ZC5qcycsCiAgJy4vanMvYXV0aC5qcycsCiAgJy4vbWFuaWZlc3QuanNvbicsCiAgJy4vaWNvbnMvaWNvbi0xOTIucG5nJywKICAnLi9pY29ucy9pY29uLTUxMi5wbmcnCl07CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ2luc3RhbGwnLCBmdW5jdGlvbiAoZSkgewogIGUud2FpdFVudGlsKAogICAgY2FjaGVzLm9wZW4oQ0FDSEVfTkFNRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgcmV0dXJuIGNhY2hlLmFkZEFsbChBU1NFVFMpLmNhdGNoKGZ1bmN0aW9uICgpIHt9KTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgeyByZXR1cm4gc2VsZi5za2lwV2FpdGluZygpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdhY3RpdmF0ZScsIGZ1bmN0aW9uIChlKSB7CiAgZS53YWl0VW50aWwoCiAgICBjYWNoZXMua2V5cygpLnRoZW4oZnVuY3Rpb24gKGtleXMpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKGtleXMuZmlsdGVyKGZ1bmN0aW9uIChrKSB7IHJldHVybiBrICE9PSBDQUNIRV9OQU1FOyB9KQogICAgICAgIC5tYXAoZnVuY3Rpb24gKGspIHsgcmV0dXJuIGNhY2hlcy5kZWxldGUoayk7IH0pKTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgeyByZXR1cm4gc2VsZi5jbGllbnRzLmNsYWltKCk7IH0pCiAgKTsKfSk7CgovKiDogZTnvZHkvJjlhYjvvJrmr4/mrKHor7fmsYLlhYjotbDnvZHnu5zmi7/mnIDmlrDniYjvvIzmiJDlip/liJnmm7TmlrDnvJPlrZjvvJvlpLHotKXmiY3nlKjmnKzlnLDnvJPlrZggKi8Kc2VsZi5hZGRFdmVudExpc3RlbmVyKCdmZXRjaCcsIGZ1bmN0aW9uIChlKSB7CiAgaWYgKGUucmVxdWVzdC5tZXRob2QgIT09ICdHRVQnKSByZXR1cm47CiAgbGV0IHVybDsKICB0cnkgeyB1cmwgPSBuZXcgVVJMKGUucmVxdWVzdC51cmwpOyB9IGNhdGNoIChlcnIpIHsgcmV0dXJuOyB9CiAgaWYgKHVybC5vcmlnaW4gIT09IHNlbGYubG9jYXRpb24ub3JpZ2luKSByZXR1cm47CgogIGUucmVzcG9uZFdpdGgoCiAgICBmZXRjaChlLnJlcXVlc3QpLnRoZW4oZnVuY3Rpb24gKHJlc3BvbnNlKSB7CiAgICAgIGlmIChyZXNwb25zZSAmJiByZXNwb25zZS5zdGF0dXMgPT09IDIwMCkgewogICAgICAgIGNvbnN0IGNvcHkgPSByZXNwb25zZS5jbG9uZSgpOwogICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFX05BTUUpLnRoZW4oZnVuY3Rpb24gKGNhY2hlKSB7IGNhY2hlLnB1dChlLnJlcXVlc3QsIGNvcHkpOyB9KTsKICAgICAgfQogICAgICByZXR1cm4gcmVzcG9uc2U7CiAgICB9KS5jYXRjaChmdW5jdGlvbiAoKSB7CiAgICAgIHJldHVybiBjYWNoZXMubWF0Y2goZS5yZXF1ZXN0KS50aGVuKGZ1bmN0aW9uIChjYWNoZWQpIHsKICAgICAgICBpZiAoY2FjaGVkKSByZXR1cm4gY2FjaGVkOwogICAgICAgIC8vIOWvvOiIquivt+axguaWree9keS4lOaXoOe8k+WtmOaXtu+8jOWbnumAgOWIsOmmlumhtQogICAgICAgIGlmIChlLnJlcXVlc3QubW9kZSA9PT0gJ25hdmlnYXRlJykgcmV0dXJuIGNhY2hlcy5tYXRjaCgnLi9pbmRleC5odG1sJyk7CiAgICAgICAgcmV0dXJuIFJlc3BvbnNlLmVycm9yKCk7CiAgICAgIH0pOwogICAgfSkKICApOwp9KTsK
+/* Service Worker：联网优先（network-first），保证内容更新即时生效；断网回退缓存 */
+const CACHE_NAME = 'k12-tool-v9';
+const ASSETS = [
+  './',
+  './index.html',
+  './css/style.css',
+  './js/app.js',
+  './data/data.js',
+  './data/primary-g1.js',
+  './data/primary-g2.js',
+  './data/primary-g3.js',
+  './data/primary-g4.js',
+  './data/primary-g5.js',
+  './data/primary-g6.js',
+  './data/junior-g7.js',
+  './data/junior-g8.js',
+  './data/junior-g9.js',
+  './data/graphics-data.js',
+  './js/three.min.js',
+  './js/graphics3d.js',
+  './js/graphics.js',
+  './js/cloud-sdk.global.js',
+  './js/cloud.js',
+  './js/auth.js',
+  './manifest.json',
+  './icons/icon-192.png',
+  './icons/icon-512.png'
+];
+
+self.addEventListener('install', function (e) {
+  e.waitUntil(
+    caches.open(CACHE_NAME).then(function (cache) {
+      return cache.addAll(ASSETS).catch(function () {});
+    }).then(function () { return self.skipWaiting(); })
+  );
+});
+
+self.addEventListener('activate', function (e) {
+  e.waitUntil(
+    caches.keys().then(function (keys) {
+      return Promise.all(keys.filter(function (k) { return k !== CACHE_NAME; })
+        .map(function (k) { return caches.delete(k); }));
+    }).then(function () { return self.clients.claim(); })
+  );
+});
+
+/* 联网优先：每次请求先走网络拿最新版，成功则更新缓存；失败才用本地缓存 */
+self.addEventListener('fetch', function (e) {
+  if (e.request.method !== 'GET') return;
+  let url;
+  try { url = new URL(e.request.url); } catch (err) { return; }
+  if (url.origin !== self.location.origin) return;
+
+  e.respondWith(
+    fetch(e.request).then(function (response) {
+      if (response && response.status === 200) {
+        const copy = response.clone();
+        caches.open(CACHE_NAME).then(function (cache) { cache.put(e.request, copy); });
+      }
+      return response;
+    }).catch(function () {
+      return caches.match(e.request).then(function (cached) {
+        if (cached) return cached;
+        // 导航请求断网且无缓存时，回退到首页
+        if (e.request.mode === 'navigate') return caches.match('./index.html');
+        return Response.error();
+      });
+    })
+  );
+});

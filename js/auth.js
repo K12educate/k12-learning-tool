@@ -1,1 +1,183 @@
-LyogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiAqIOeZu+W9leaooeWdl++8muaJi+acuuWPt+mqjOivgeegge+8iE9UUO+8ie+8jOS8muivneeUseS6keacjeWKoee7tOaKpAogKiA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gKi8KKGZ1bmN0aW9uICgpIHsKICAndXNlIHN0cmljdCc7CgogIGNvbnN0ICQgPSBmdW5jdGlvbiAoaWQpIHsgcmV0dXJuIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKGlkKTsgfTsKICBsZXQgY2xvdWQgPSBudWxsOwogIGxldCBwZW5kaW5nT3RwID0gbnVsbDsgICAvLyB7IHBob25lLCB2ZXJpZmljYXRpb25JZCwgaXNFeGlzdGluZ1VzZXIgfQogIGxldCBjdXJyZW50U2Vzc2lvbiA9IG51bGw7CiAgbGV0IG9uTG9naW5DaGFuZ2UgPSBudWxsOyAvLyDnlLEgYXBwLmpzIOazqOWFpe+8jOeZu+W9lS/pgIDlh7rml7bliLfmlrDnlYzpnaIKCiAgZnVuY3Rpb24gcmVhZHkoKSB7CiAgICBpZiAoY2xvdWQpIHJldHVybiB0cnVlOwogICAgaWYgKHdpbmRvdy5LMTJfQ0xPVUQpIHsgY2xvdWQgPSB3aW5kb3cuSzEyX0NMT1VEOyByZXR1cm4gdHJ1ZTsgfQogICAgcmV0dXJuIGZhbHNlOwogIH0KCiAgZnVuY3Rpb24gc2hvd0Vycm9yKG1zZywgZWwpIHsKICAgIGNvbnN0IGJveCA9IGVsIHx8ICQoJ2xvZ2luRXJyb3InKTsKICAgIGlmICghYm94KSByZXR1cm47CiAgICBib3gudGV4dENvbnRlbnQgPSBtc2cgfHwgJyc7CiAgICBib3guc3R5bGUuZGlzcGxheSA9IG1zZyA/ICdibG9jaycgOiAnbm9uZSc7CiAgfQoKICBmdW5jdGlvbiBzaG93U3RlcChzdGVwKSB7CiAgICAkKCdsb2dpbkZvcm1TdGVwMScpLnN0eWxlLmRpc3BsYXkgPSBzdGVwID09PSAxID8gJ2ZsZXgnIDogJ25vbmUnOwogICAgJCgnbG9naW5Gb3JtU3RlcDInKS5zdHlsZS5kaXNwbGF5ID0gc3RlcCA9PT0gMiA/ICdmbGV4JyA6ICdub25lJzsKICAgIHNob3dFcnJvcignJyk7CiAgfQoKICBmdW5jdGlvbiBvcGVuTG9naW4oKSB7CiAgICBpZiAoIXJlYWR5KCkpIHsgYWxlcnQoJ+eZu+W9leacjeWKoeWKoOi9veS4re+8jOivt+eojeWQjumHjeivlScpOyByZXR1cm47IH0KICAgICQoJ2xvZ2luT3ZlcmxheScpLnN0eWxlLmRpc3BsYXkgPSAnZmxleCc7CiAgICBzaG93U3RlcCgxKTsKICAgIGNvbnN0IHBob25lID0gJCgnbG9naW5QaG9uZScpLnZhbHVlIHx8ICcnOwogICAgJCgncGhvbmVFcnJvcicpLnN0eWxlLmRpc3BsYXkgPSAnbm9uZSc7CiAgICBzZXRUaW1lb3V0KGZ1bmN0aW9uICgpIHsgJCgnbG9naW5QaG9uZScpLmZvY3VzKCk7IH0sIDUwKTsKICB9CiAgZnVuY3Rpb24gY2xvc2VMb2dpbigpIHsgJCgnbG9naW5PdmVybGF5Jykuc3R5bGUuZGlzcGxheSA9ICdub25lJzsgfQoKICAvLyAtLS0tLS0tLS0tIOesrOS4gOatpe+8muWPkemAgemqjOivgeeggSAtLS0tLS0tLS0tCiAgYXN5bmMgZnVuY3Rpb24gc2VuZENvZGUoKSB7CiAgICBjb25zdCBwaG9uZSA9ICgkKCdsb2dpblBob25lJykudmFsdWUgfHwgJycpLnRyaW0oKTsKICAgIGlmICghL14xXGR7MTB9JC8udGVzdChwaG9uZSkpIHsKICAgICAgJCgncGhvbmVFcnJvcicpLnRleHRDb250ZW50ID0gJ+ivt+i+k+WFpeato+ehrueahCAxMSDkvY3miYvmnLrlj7cnOwogICAgICAkKCdwaG9uZUVycm9yJykuc3R5bGUuZGlzcGxheSA9ICdibG9jayc7CiAgICAgIHJldHVybjsKICAgIH0KICAgICQoJ3Bob25lRXJyb3InKS5zdHlsZS5kaXNwbGF5ID0gJ25vbmUnOwogICAgc2hvd0Vycm9yKCcnKTsKICAgIGNvbnN0IGJ0biA9ICQoJ2J0blNlbmRDb2RlJyk7CiAgICBidG4uZGlzYWJsZWQgPSB0cnVlOyBidG4udGV4dENvbnRlbnQgPSAn5Y+R6YCB5Lit4oCmJzsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHNlbnQgPSBhd2FpdCBjbG91ZC5hdXRoLnNlbmRPdHAoeyBwaG9uZTogcGhvbmUgfSk7CiAgICAgIGlmIChzZW50LmVycm9yKSB7CiAgICAgICAgc2hvd0Vycm9yKHNlbnQuZXJyb3IubWVzc2FnZSB8fCAn6aqM6K+B56CB5Y+R6YCB5aSx6LSl77yM6K+36YeN6K+VJyk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CiAgICAgIHBlbmRpbmdPdHAgPSB7IHBob25lOiBwaG9uZSwgdmVyaWZpY2F0aW9uSWQ6IHNlbnQuZGF0YS52ZXJpZmljYXRpb25JZCwgaXNFeGlzdGluZ1VzZXI6IHNlbnQuZGF0YS5pc0V4aXN0aW5nVXNlciB9OwogICAgICAkKCdsb2dpblBob25lTWFzaycpLnRleHRDb250ZW50ID0gcGhvbmUuc2xpY2UoMCwgMykgKyAnKioqKicgKyBwaG9uZS5zbGljZSg3KTsKICAgICAgc2hvd1N0ZXAoMik7CiAgICAgIHN0YXJ0Q291bnRkb3duKCk7CiAgICB9IGNhdGNoIChlKSB7CiAgICAgIHNob3dFcnJvcign572R57uc5byC5bi477yM6K+35qOA5p+l572R57uc5ZCO6YeN6K+VJyk7CiAgICB9IGZpbmFsbHkgewogICAgICBidG4uZGlzYWJsZWQgPSBmYWxzZTsgYnRuLnRleHRDb250ZW50ID0gJ+iOt+WPlumqjOivgeeggSc7CiAgICB9CiAgfQoKICBsZXQgY291bnRkb3duVGltZXIgPSBudWxsOwogIGZ1bmN0aW9uIHN0YXJ0Q291bnRkb3duKCkgewogICAgbGV0IHNlYyA9IDYwOwogICAgY29uc3QgYnRuID0gJCgnYnRuUmVzZW5kJyk7CiAgICBidG4uZGlzYWJsZWQgPSB0cnVlOwogICAgY2xlYXJJbnRlcnZhbChjb3VudGRvd25UaW1lcik7CiAgICBjb3VudGRvd25UaW1lciA9IHNldEludGVydmFsKGZ1bmN0aW9uICgpIHsKICAgICAgc2VjLS07CiAgICAgIGlmIChzZWMgPD0gMCkgewogICAgICAgIGNsZWFySW50ZXJ2YWwoY291bnRkb3duVGltZXIpOwogICAgICAgIGJ0bi5kaXNhYmxlZCA9IGZhbHNlOyBidG4udGV4dENvbnRlbnQgPSAn6YeN5paw5Y+R6YCB6aqM6K+B56CBJzsKICAgICAgfSBlbHNlIHsKICAgICAgICBidG4udGV4dENvbnRlbnQgPSBzZWMgKyAnIOenkuWQjumHjeWPkSc7CiAgICAgIH0KICAgIH0sIDEwMDApOwogIH0KCiAgLy8gLS0tLS0tLS0tLSDnrKzkuozmraXvvJrmj5DkuqTpqozor4HnoIEgLS0tLS0tLS0tLQogIGFzeW5jIGZ1bmN0aW9uIHZlcmlmeUNvZGUoKSB7CiAgICBjb25zdCBjb2RlID0gKCQoJ2xvZ2luQ29kZScpLnZhbHVlIHx8ICcnKS50cmltKCk7CiAgICBjb25zdCBwZW5kaW5nID0gcGVuZGluZ090cDsKICAgIGlmICghcGVuZGluZykgeyBzaG93RXJyb3IoJ+ivt+WFiOiOt+WPlumqjOivgeeggScpOyByZXR1cm47IH0KICAgIGlmICghL15cZHs2fSQvLnRlc3QoY29kZSkpIHsgc2hvd0Vycm9yKCfor7fovpPlhaUgNiDkvY3mlbDlrZfpqozor4HnoIEnKTsgcmV0dXJuOyB9CiAgICBjb25zdCBidG4gPSAkKCdidG5WZXJpZnlDb2RlJyk7CiAgICBidG4uZGlzYWJsZWQgPSB0cnVlOyBidG4udGV4dENvbnRlbnQgPSAn55m75b2V5Lit4oCmJzsKICAgIHNob3dFcnJvcignJyk7CiAgICB0cnkgewogICAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBjbG91ZC5hdXRoLnZlcmlmeU90cCh7CiAgICAgICAgcGhvbmU6IHBlbmRpbmcucGhvbmUsCiAgICAgICAgdmVyaWZpY2F0aW9uSWQ6IHBlbmRpbmcudmVyaWZpY2F0aW9uSWQsCiAgICAgICAgaXNFeGlzdGluZ1VzZXI6IHBlbmRpbmcuaXNFeGlzdGluZ1VzZXIsCiAgICAgICAgdG9rZW46IGNvZGUKICAgICAgfSk7CiAgICAgIGlmIChyZXN1bHQuZXJyb3IpIHsKICAgICAgICBzaG93RXJyb3IocmVzdWx0LmVycm9yLm1lc3NhZ2UgfHwgJ+mqjOivgeeggemUmeivr+aIluW3sui/h+acnycpOwogICAgICAgIHJldHVybjsKICAgICAgfQogICAgICBjdXJyZW50U2Vzc2lvbiA9IHJlc3VsdC5kYXRhOwogICAgICBwZW5kaW5nT3RwID0gbnVsbDsKICAgICAgY2xlYXJJbnRlcnZhbChjb3VudGRvd25UaW1lcik7CiAgICAgIGNsb3NlTG9naW4oKTsKICAgICAgaWYgKG9uTG9naW5DaGFuZ2UpIG9uTG9naW5DaGFuZ2UoY3VycmVudFNlc3Npb24pOwogICAgfSBjYXRjaCAoZSkgewogICAgICBzaG93RXJyb3IoJ+e9kee7nOW8guW4uO+8jOivt+ajgOafpee9kee7nOWQjumHjeivlScpOwogICAgfSBmaW5hbGx5IHsKICAgICAgYnRuLmRpc2FibGVkID0gZmFsc2U7IGJ0bi50ZXh0Q29udGVudCA9ICfnmbvlvZUgLyDms6jlhownOwogICAgfQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gcmVzZW5kKCkgewogICAgaWYgKCFwZW5kaW5nT3RwKSB7IHNob3dTdGVwKDEpOyByZXR1cm47IH0KICAgIGNvbnN0IGJ0biA9ICQoJ2J0blJlc2VuZCcpOwogICAgYnRuLmRpc2FibGVkID0gdHJ1ZTsgYnRuLnRleHRDb250ZW50ID0gJ+WPkemAgeS4reKApic7CiAgICB0cnkgewogICAgICBjb25zdCBzZW50ID0gYXdhaXQgY2xvdWQuYXV0aC5zZW5kT3RwKHsgcGhvbmU6IHBlbmRpbmdPdHAucGhvbmUgfSk7CiAgICAgIGlmIChzZW50LmVycm9yKSB7IHNob3dFcnJvcihzZW50LmVycm9yLm1lc3NhZ2UgfHwgJ+WPkemAgeWksei0pScpOyByZXR1cm47IH0KICAgICAgcGVuZGluZ090cC52ZXJpZmljYXRpb25JZCA9IHNlbnQuZGF0YS52ZXJpZmljYXRpb25JZDsKICAgICAgcGVuZGluZ090cC5pc0V4aXN0aW5nVXNlciA9IHNlbnQuZGF0YS5pc0V4aXN0aW5nVXNlcjsKICAgICAgc2hvd0Vycm9yKCcnKTsKICAgICAgJCgnbG9naW5Db2RlJykudmFsdWUgPSAnJzsKICAgICAgc3RhcnRDb3VudGRvd24oKTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgc2hvd0Vycm9yKCfnvZHnu5zlvILluLjvvIzor7fph43or5UnKTsKICAgIH0gZmluYWxseSB7CiAgICAgIGlmIChidG4udGV4dENvbnRlbnQgPT09ICflj5HpgIHkuK3igKYnKSBidG4udGV4dENvbnRlbnQgPSAn6YeN5paw5Y+R6YCB6aqM6K+B56CBJzsKICAgIH0KICB9CgogIC8vIC0tLS0tLS0tLS0g5Lya6K+dIC0tLS0tLS0tLS0KICBhc3luYyBmdW5jdGlvbiByZXN0b3JlKCkgewogICAgaWYgKCFyZWFkeSgpKSByZXR1cm4gbnVsbDsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlcyA9IGF3YWl0IGNsb3VkLmF1dGguZ2V0U2Vzc2lvbigpOwogICAgICBpZiAoIXJlcy5lcnJvciAmJiByZXMuZGF0YSkgewogICAgICAgIGN1cnJlbnRTZXNzaW9uID0gcmVzLmRhdGE7CiAgICAgICAgaWYgKG9uTG9naW5DaGFuZ2UpIG9uTG9naW5DaGFuZ2UoY3VycmVudFNlc3Npb24pOwogICAgICB9CiAgICB9IGNhdGNoIChlKSB7IC8qIOe9kee7nOW8guW4uOaXtuS/neaMgeacqueZu+W9le+8jOS4jeW9seWTjeemu+e6v+S9v+eUqCAqLyB9CiAgICByZXR1cm4gY3VycmVudFNlc3Npb247CiAgfQoKICBhc3luYyBmdW5jdGlvbiBzaWduT3V0KCkgewogICAgaWYgKGNsb3VkKSB7CiAgICAgIHRyeSB7IGF3YWl0IGNsb3VkLmF1dGguc2lnbk91dCgpOyB9IGNhdGNoIChlKSB7IC8qIGlnbm9yZSAqLyB9CiAgICB9CiAgICBjdXJyZW50U2Vzc2lvbiA9IG51bGw7CiAgICBpZiAob25Mb2dpbkNoYW5nZSkgb25Mb2dpbkNoYW5nZShudWxsKTsKICB9CgogIGZ1bmN0aW9uIGdldFVzZXIoKSB7CiAgICByZXR1cm4gY3VycmVudFNlc3Npb24gJiYgY3VycmVudFNlc3Npb24udXNlciA/IGN1cnJlbnRTZXNzaW9uLnVzZXIgOiBudWxsOwogIH0KCiAgLy8g57uR5a6a5LqL5Lu2CiAgJCgnYnRuU2VuZENvZGUnKS5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsIHNlbmRDb2RlKTsKICAkKCdidG5WZXJpZnlDb2RlJykuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCB2ZXJpZnlDb2RlKTsKICAkKCdidG5SZXNlbmQnKS5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsIHJlc2VuZCk7CiAgJCgnYnRuQmFja1Bob25lJykuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCBmdW5jdGlvbiAoKSB7IHBlbmRpbmdPdHAgPSBudWxsOyBzaG93U3RlcCgxKTsgfSk7CiAgJCgnYnRuQ2xvc2VMb2dpbicpLmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJywgY2xvc2VMb2dpbik7CiAgJCgnbG9naW5PdmVybGF5JykuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCBmdW5jdGlvbiAoZSkgeyBpZiAoZS50YXJnZXQgPT09IHRoaXMpIGNsb3NlTG9naW4oKTsgfSk7CiAgJCgnbG9naW5QaG9uZScpLmFkZEV2ZW50TGlzdGVuZXIoJ2lucHV0JywgZnVuY3Rpb24gKCkgeyAkKCdwaG9uZUVycm9yJykuc3R5bGUuZGlzcGxheSA9ICdub25lJzsgfSk7CiAgJCgnbG9naW5Db2RlJykuYWRkRXZlbnRMaXN0ZW5lcigna2V5ZG93bicsIGZ1bmN0aW9uIChlKSB7IGlmIChlLmtleSA9PT0gJ0VudGVyJykgdmVyaWZ5Q29kZSgpOyB9KTsKICAkKCdsb2dpblBob25lJykuYWRkRXZlbnRMaXN0ZW5lcigna2V5ZG93bicsIGZ1bmN0aW9uIChlKSB7IGlmIChlLmtleSA9PT0gJ0VudGVyJykgc2VuZENvZGUoKTsgfSk7CgogIHdpbmRvdy5LMTJfQVVUSCA9IHsKICAgIG9wZW5Mb2dpbjogb3BlbkxvZ2luLAogICAgcmVzdG9yZTogcmVzdG9yZSwKICAgIHNpZ25PdXQ6IHNpZ25PdXQsCiAgICBnZXRVc2VyOiBnZXRVc2VyLAogICAgc2V0T25DaGFuZ2U6IGZ1bmN0aW9uIChmbikgeyBvbkxvZ2luQ2hhbmdlID0gZm47IH0sCiAgICBpc0xvZ2dlZEluOiBmdW5jdGlvbiAoKSB7IHJldHVybiAhIWdldFVzZXIoKTsgfQogIH07Cn0pKCk7Cg==
+/* ============================================================
+ * 登录模块：手机号验证码（OTP），会话由云服务维护
+ * ============================================================ */
+(function () {
+  'use strict';
+
+  const $ = function (id) { return document.getElementById(id); };
+  let cloud = null;
+  let pendingOtp = null;   // { phone, verificationId, isExistingUser }
+  let currentSession = null;
+  let onLoginChange = null; // 由 app.js 注入，登录/退出时刷新界面
+
+  function ready() {
+    if (cloud) return true;
+    if (window.K12_CLOUD) { cloud = window.K12_CLOUD; return true; }
+    return false;
+  }
+
+  function showError(msg, el) {
+    const box = el || $('loginError');
+    if (!box) return;
+    box.textContent = msg || '';
+    box.style.display = msg ? 'block' : 'none';
+  }
+
+  function showStep(step) {
+    $('loginFormStep1').style.display = step === 1 ? 'flex' : 'none';
+    $('loginFormStep2').style.display = step === 2 ? 'flex' : 'none';
+    showError('');
+  }
+
+  function openLogin() {
+    if (!ready()) { alert('登录服务加载中，请稍后重试'); return; }
+    $('loginOverlay').style.display = 'flex';
+    showStep(1);
+    const phone = $('loginPhone').value || '';
+    $('phoneError').style.display = 'none';
+    setTimeout(function () { $('loginPhone').focus(); }, 50);
+  }
+  function closeLogin() { $('loginOverlay').style.display = 'none'; }
+
+  // ---------- 第一步：发送验证码 ----------
+  async function sendCode() {
+    const phone = ($('loginPhone').value || '').trim();
+    if (!/^1\d{10}$/.test(phone)) {
+      $('phoneError').textContent = '请输入正确的 11 位手机号';
+      $('phoneError').style.display = 'block';
+      return;
+    }
+    $('phoneError').style.display = 'none';
+    showError('');
+    const btn = $('btnSendCode');
+    btn.disabled = true; btn.textContent = '发送中…';
+    try {
+      const sent = await cloud.auth.sendOtp({ phone: phone });
+      if (sent.error) {
+        showError(sent.error.message || '验证码发送失败，请重试');
+        return;
+      }
+      pendingOtp = { phone: phone, verificationId: sent.data.verificationId, isExistingUser: sent.data.isExistingUser };
+      $('loginPhoneMask').textContent = phone.slice(0, 3) + '****' + phone.slice(7);
+      showStep(2);
+      startCountdown();
+    } catch (e) {
+      showError('网络异常，请检查网络后重试');
+    } finally {
+      btn.disabled = false; btn.textContent = '获取验证码';
+    }
+  }
+
+  let countdownTimer = null;
+  function startCountdown() {
+    let sec = 60;
+    const btn = $('btnResend');
+    btn.disabled = true;
+    clearInterval(countdownTimer);
+    countdownTimer = setInterval(function () {
+      sec--;
+      if (sec <= 0) {
+        clearInterval(countdownTimer);
+        btn.disabled = false; btn.textContent = '重新发送验证码';
+      } else {
+        btn.textContent = sec + ' 秒后重发';
+      }
+    }, 1000);
+  }
+
+  // ---------- 第二步：提交验证码 ----------
+  async function verifyCode() {
+    const code = ($('loginCode').value || '').trim();
+    const pending = pendingOtp;
+    if (!pending) { showError('请先获取验证码'); return; }
+    if (!/^\d{6}$/.test(code)) { showError('请输入 6 位数字验证码'); return; }
+    const btn = $('btnVerifyCode');
+    btn.disabled = true; btn.textContent = '登录中…';
+    showError('');
+    try {
+      const result = await cloud.auth.verifyOtp({
+        phone: pending.phone,
+        verificationId: pending.verificationId,
+        isExistingUser: pending.isExistingUser,
+        token: code
+      });
+      if (result.error) {
+        showError(result.error.message || '验证码错误或已过期');
+        return;
+      }
+      currentSession = result.data;
+      pendingOtp = null;
+      clearInterval(countdownTimer);
+      closeLogin();
+      if (onLoginChange) onLoginChange(currentSession);
+    } catch (e) {
+      showError('网络异常，请检查网络后重试');
+    } finally {
+      btn.disabled = false; btn.textContent = '登录 / 注册';
+    }
+  }
+
+  async function resend() {
+    if (!pendingOtp) { showStep(1); return; }
+    const btn = $('btnResend');
+    btn.disabled = true; btn.textContent = '发送中…';
+    try {
+      const sent = await cloud.auth.sendOtp({ phone: pendingOtp.phone });
+      if (sent.error) { showError(sent.error.message || '发送失败'); return; }
+      pendingOtp.verificationId = sent.data.verificationId;
+      pendingOtp.isExistingUser = sent.data.isExistingUser;
+      showError('');
+      $('loginCode').value = '';
+      startCountdown();
+    } catch (e) {
+      showError('网络异常，请重试');
+    } finally {
+      if (btn.textContent === '发送中…') btn.textContent = '重新发送验证码';
+    }
+  }
+
+  // ---------- 会话 ----------
+  async function restore() {
+    if (!ready()) return null;
+    try {
+      const res = await cloud.auth.getSession();
+      if (!res.error && res.data) {
+        currentSession = res.data;
+        if (onLoginChange) onLoginChange(currentSession);
+      }
+    } catch (e) { /* 网络异常时保持未登录，不影响离线使用 */ }
+    return currentSession;
+  }
+
+  async function signOut() {
+    if (cloud) {
+      try { await cloud.auth.signOut(); } catch (e) { /* ignore */ }
+    }
+    currentSession = null;
+    if (onLoginChange) onLoginChange(null);
+  }
+
+  function getUser() {
+    return currentSession && currentSession.user ? currentSession.user : null;
+  }
+
+  // 绑定事件
+  $('btnSendCode').addEventListener('click', sendCode);
+  $('btnVerifyCode').addEventListener('click', verifyCode);
+  $('btnResend').addEventListener('click', resend);
+  $('btnBackPhone').addEventListener('click', function () { pendingOtp = null; showStep(1); });
+  $('btnCloseLogin').addEventListener('click', closeLogin);
+  $('loginOverlay').addEventListener('click', function (e) { if (e.target === this) closeLogin(); });
+  $('loginPhone').addEventListener('input', function () { $('phoneError').style.display = 'none'; });
+  $('loginCode').addEventListener('keydown', function (e) { if (e.key === 'Enter') verifyCode(); });
+  $('loginPhone').addEventListener('keydown', function (e) { if (e.key === 'Enter') sendCode(); });
+
+  window.K12_AUTH = {
+    openLogin: openLogin,
+    restore: restore,
+    signOut: signOut,
+    getUser: getUser,
+    setOnChange: function (fn) { onLoginChange = fn; },
+    isLoggedIn: function () { return !!getUser(); }
+  };
+})();
